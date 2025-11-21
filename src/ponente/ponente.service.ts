@@ -31,10 +31,12 @@ export class PonenteService {
     async findById(id: number): Promise<PonenteEntity> {
         const ponente = await this.ponenteRepository.findOne({where: {id}});
         if (!ponente) {
-            throw new Error('Ponente no encontrado');
+            throw new Error('Ponente no encontrado jaja');
         }
         return ponente;
     }
+
+
 
     // delete by id
     async deleteById(id:number){
